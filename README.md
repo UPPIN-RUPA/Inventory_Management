@@ -1,24 +1,22 @@
 # Inventory Management
 
-This is a Vite + React app for the Spring Boot inventory backend in:
-
-`/Users/rupa_uppin/Documents/New project/Inventory_Management_backend`
+This is a Vite + React app for the Spring Boot inventory management backend.
 
 It talks directly to the backend API and works with the backend's default local CORS settings for `http://localhost:5173`.
 
 ## Run Locally
 
-Start the backend first. The H2 dev profile is the easiest option:
+Start the backend first. If you are using the companion Spring Boot backend repo, run its local dev profile so the API is available on `http://localhost:8080`.
 
 ```bash
-cd /Users/rupa_uppin/Documents/New\ project/Inventory_Management_backend
+# from the backend repo
 sh ./run-dev.sh
 ```
 
 Then install dependencies and run the frontend:
 
 ```bash
-cd /Users/rupa_uppin/Documents/New\ project/Inventory_Management_frontend
+# from this repo
 cp .env.example .env
 npm install
 npm run dev
